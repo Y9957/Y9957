@@ -10,7 +10,14 @@ AI가 내놓은 결과를 그대로 쓰기보다, **데이터로 검증하고 �
 
 ---
 
-#### 📌 대표 프로젝트
+#### 🧪 개인 프로젝트
+
+| 프로젝트 | 내용 | 기술 |
+|---|---|---|
+| [**jobmate-ai**](https://github.com/Y9957/jobmate-ai) | 이력서·채용공고 적합성 분석 Agent. LLM이 인용한 근거를 코드로 원문과 대조하고 LLM으로 한 번 더 검증. 라벨링한 174개 요구조건으로 검증 단계별 정확도를 측정하고, 보지 않은 test에서 차이가 없었던 결과까지 그대로 기록 | LangGraph · FastAPI · React · PostgreSQL · Ollama |
+| [**bapchingu**](https://github.com/Y9957/bapchingu) | 공강 기반 식사 매칭 서비스. HTML 프로토타입을 FastAPI·PostgreSQL로 이전(동시 신청을 DB에서 막아 12명 동시 요청 중 1명만 성공), 카카오 로컬 API 수집 파이프라인(703곳, 기존 맛집 연결 16→35/43), 이용자 가격 제보는 사람 확인 전까지 분리 | FastAPI · PostgreSQL · Docker · GitHub Actions |
+
+#### 📌 KT AIVLE School 프로젝트
 
 | 프로젝트 | 내용 | 기술 |
 |---|---|---|
@@ -28,4 +35,5 @@ AI가 내놓은 결과를 그대로 쓰기보다, **데이터로 검증하고 �
 
 - **AI / LLM** — Python · LangGraph · LangChain · OpenAI API
 - **ML / Data** — LightGBM · scikit-learn · SHAP · pandas · PostgreSQL
-- **Backend / Cloud** — Spring Boot · JPA · REST API · AWS (EC2 · RDS) · Docker · GitHub Actions
+- **Backend / Cloud** — FastAPI · Spring Boot · JPA · REST API · AWS (EC2 · RDS) · Docker · GitHub Actions
+- **Frontend** — React · TypeScript (JobMate AI)
